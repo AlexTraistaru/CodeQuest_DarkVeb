@@ -1,0 +1,7 @@
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <!-- Only the Android emulator's special host address can use HTTP for local development. -->
+    <domain-config cleartextTrafficPermitted="true"><domain>10.0.2.2</domain></domain-config>
+    <!-- Debug builds may trust a CA that the developer explicitly installed on the test device. -->
+    <debug-overrides><trust-anchors><certificates src="user" /></trust-anchors></debug-overrides>
+</network-security-config>
