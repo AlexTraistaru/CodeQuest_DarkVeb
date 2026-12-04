@@ -1,4 +1,4 @@
-1. Extrage arhiva. Rulează `START-WINDOWS.bat` pentru a prelua wrapper-ul Gradle oficial 8.13. 
+1. Cloneaza si rulează `START-WINDOWS.bat` pentru a prelua wrapper-ul Gradle oficial 8.13. 
 2. Android Studio > File > Open > selectează folderul HackSie-Android (cel cu settings.gradle).
 3. Folosește Gradle JDK 17 (sau JDK-ul integrat compatibil), Android SDK 36. Sync Project with Gradle Files. 
 4. Creează cont cu un email (fictiv) și o parolă de minimum 8 caractere. 
